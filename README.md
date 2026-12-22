@@ -64,38 +64,38 @@ Or you can choose to copy the following content into your hosts file, and manual
 
 ```
 # Gennerate by Speed-github
-185.199.109.215                github.githubassets.com
-140.82.112.22                  central.github.com
-185.199.108.133                desktop.githubusercontent.com
+185.199.111.215                github.githubassets.com
+140.82.114.21                  central.github.com
+185.199.109.133                desktop.githubusercontent.com
 185.199.108.133                camo.githubusercontent.com
 185.199.108.133                github.map.fastly.net
-151.101.201.194                github.global.ssl.fastly.net
-20.172.24.160                  gist.github.com
-185.199.109.153                github.io
-20.172.24.160                  github.com
-172.182.252.137                api.github.com
-185.199.108.133                raw.githubusercontent.com
-185.199.110.133                user-images.githubusercontent.com
-185.199.108.133                favicons.githubusercontent.com
+146.75.37.194                  github.global.ssl.fastly.net
+140.82.112.4                   gist.github.com
+185.199.111.153                github.io
+140.82.112.4                   github.com
+48.202.248.39                  api.github.com
+185.199.109.133                raw.githubusercontent.com
+185.199.108.133                user-images.githubusercontent.com
+185.199.109.133                favicons.githubusercontent.com
 185.199.108.133                avatars5.githubusercontent.com
 185.199.108.133                avatars4.githubusercontent.com
-185.199.108.133                avatars3.githubusercontent.com
-185.199.110.133                avatars2.githubusercontent.com
-185.199.109.133                avatars1.githubusercontent.com
-185.199.111.133                avatars0.githubusercontent.com
-185.199.111.133                avatars.githubusercontent.com
-172.182.252.132                codeload.github.com
-16.15.161.63                   github-cloud.s3.amazonaws.com
-52.217.128.18                  github-com.s3.amazonaws.com
-16.182.35.194                  github-production-release-asset-2e65be.s3.amazonaws.com
-54.231.225.170                 github-production-user-asset-6210df.s3.amazonaws.com
-54.231.235.34                  github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.110.133                avatars3.githubusercontent.com
+185.199.108.133                avatars2.githubusercontent.com
+185.199.108.133                avatars1.githubusercontent.com
+185.199.110.133                avatars0.githubusercontent.com
+185.199.110.133                avatars.githubusercontent.com
+140.82.113.9                   codeload.github.com
+16.182.32.218                  github-cloud.s3.amazonaws.com
+52.217.206.250                 github-com.s3.amazonaws.com
+52.217.78.200                  github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.174.205                  github-production-user-asset-6210df.s3.amazonaws.com
+52.217.162.234                 github-production-repository-file-5c1aeb.s3.amazonaws.com
 185.199.108.153                githubstatus.com
-140.82.113.17                  github.community
+140.82.114.17                  github.community
 185.199.108.133                media.githubusercontent.com
 
 
-# Last modified 2026-12-22 13:49:59
+# Last modified 2026-12-22 21:37:20
 # Star repo at https://github.com/jvxiao/speed-github
 ```
 
